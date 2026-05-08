@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="faqs_2b5035">
+  <title>FAQs</title>
+  <shortdesc>This section contains frequently asked questions. It also provides the solution to frequently occurring errors.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>This section contains frequently asked questions. It also provides the solution to frequently occurring errors. </p>
+    <section>
+      <p>
+        <b>How do I set up a user?</b>
+      </p>
+      <p>You can set up a user from the <b>Adobe Sign Admin</b><b> Settings</b> tab.</p>
+      <p>For more information on setting up a user, refer to <xref href="../configuring_adobe_sign_admin_s_161156677/configuring_adobe_sign_admin_s_161156677.dita">Configuring Adobe Sign Admin Settings</xref>.</p>
+    </section>
+    <section>
+      <p>
+        <b>How do I merge data from Salesforce into my Document Cloud agreements before sending for signature?</b>
+      </p>
+      <p>You can merge data from Salesforce into your Document Cloud agreements using Merge Mappings.</p>
+      <p>For more information on Merge Mappings, refer to <xref href="../configuring_mappings_143887809/configuring_mappings_143887809.dita">Configuring Mappings</xref>.</p>
+    </section>
+    <section>
+      <p>
+        <b>How do I push data from signed Document Cloud agreements back to Salesforce?</b>
+      </p>
+      <p>You can push data from signed Document Cloud agreements back to Salesforce using Data Mappings.</p>
+      <p>For more information on Data Mappings, refer to <xref href="../configuring_mappings_143887809/configuring_mappings_143887809.dita">Configuring Mappings</xref>. </p>
+    </section>
+    <section>
+      <p>
+        <b>How do I add multiple signers in the document?</b>
+      </p>
+      <p>You can add multiple signers in the document. The order of the signers can also be specified.</p>
+      <p>To add multiple signers,</p>
+      <ol>
+        <li>Click the <b>Agreements</b> tab.</li>
+        <li>Select the agreement that you want to send for signature.</li>
+        <li>Click <b>eSignature</b>. Ensure that you have attached at least one file in Notes &amp; Attachments section.</li>
+        <li>Select the attachment and template.</li>
+        <li>Click <b>Select</b>.</li>
+        <li>On the Document Cloud Actions page, click <b>Add Recipient</b> and add as many recipients that you want.</li>
+        <li>Provide requisite information for other fields.</li>
+        <li>To send the agreement for signature, click <b>Send for Signature</b>.
+-or-
+To save the agreement, click <b>Save Agreement</b>.</li>
+      </ol>
+    </section>
+    <section>
+      <p>
+        <b>How do I check the status of the document?</b>
+      </p>
+      <p>To check the status of the document that is send for signature, you must have configured the eSignature related list.</p>
+      <p>To check the status of the document,</p>
+      <ol>
+        <li>Click the <b>Agreements</b> tab.</li>
+        <li>Select the agreement that you want to view the agreement status for.</li>
+        <li>Scroll down to <b>eSignatures</b> related list.</li>
+        <li>You can view the status of the agreement under <b>Agreement Status</b> column.
+
+<ph><image href="../attachments/143887810/143887860.png"><alt></alt></image></ph></li>
+      </ol>
+    </section>
+  </conbody>
+</concept>

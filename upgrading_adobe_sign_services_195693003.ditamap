@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-upgrading_adobe_sign_services">
+  <title>Upgrading Adobe Sign Services</title>
+  <topicref href="upgrading_adobe_sign_services_195693003/upgrading_adobe_sign_services_vseptember22.dita" type="concept" navtitle=".Upgrading Adobe Sign Services vSeptember-22"/>
+  <topicref href="upgrading_adobe_sign_services_195693003/preparing_for_upgrade.dita" type="concept" navtitle="Preparing for Upgrade"/>
+  <topicref href="upgrading_adobe_sign_services_195693003/upgrading_to_adobe_sign_services_september_22.dita" type="concept" navtitle="Upgrading to Adobe Sign Services September '22"/>
+  <topicref href="upgrading_adobe_sign_services_195693003/upgrading_adobe_sign_services_frommay_22_to_september_22.dita" type="concept" navtitle="Upgrading Adobe Sign Services fromMay '22 to September '22"/>
+</map>

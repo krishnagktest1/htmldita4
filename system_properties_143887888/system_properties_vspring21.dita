@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="system_properties_vspring21_0a0675">
+  <title>.System Properties vSpring-21</title>
+  <shortdesc>You must create the System Properties record under theApttus-Adobe eSignature Properties custom setting with the API…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>You must create the System Properties record under the <ph>Apttus-</ph>Adobe eSignature Properties custom setting with the API Name <b><ph>ApttusAdobeESignatureProperties__c</ph>.</b> </p>
+    <p>You need to configure the <ph>Apttus-Adobe eSignature Properties </ph>custom setting with <ph>Apttus_Echosign namespace when sending an agreement for eSignature. </ph></p>
+    <p>
+      <ph>You need to configure the <ph>Apttus-Adobe eSignature Properties </ph>custom setting with Apttus_QPESign namespace when sending a quote or proposal for eSignature.</ph>
+    </p>
+  </conbody>
+</concept>

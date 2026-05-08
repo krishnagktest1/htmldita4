@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-system_properties">
+  <title>System Properties</title>
+  <topicref href="system_properties_143887888/system_properties_vspring21.dita" type="concept" navtitle=".System Properties vSpring-21"/>
+  <topicref href="system_properties_143887888/to_create_system_properties_record.dita" type="task" navtitle="To create system properties record"/>
+</map>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="content_type_118a13">
+  <title>Content Type</title>
+  <shortdesc>Requests made to the API must be encoded asJSONand contain the header</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 21, 2022"/>
+      <revised modified="Sep 21, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Requests made to the API must be encoded as<ph> </ph><b>JSON</b><ph> </ph>and contain the header</p>
+    <table>
+      <tgroup cols="1">
+        <colspec colname="col1"/>
+        <tbody>
+          <row>
+            <entry>
+              <p>Content-Type: application/json</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-configuring_dont_copy_opportunity_setting">
+  <title>Configuring Don't Copy Opportunity Setting</title>
+  <topicref href="163938942/configuring_dont_copy_opportunity_setting_vdecember21.dita" type="concept" navtitle=".Configuring Don't Copy Opportunity Setting vDecember-21"/>
+  <topicref href="163938942/to_configure_the_admin_setting.dita" type="task" navtitle="To configure the Admin Setting"/>
+  <topicref href="163938942/levels_of_priority.dita" type="concept" navtitle="Levels of Priority"/>
+  <topicref href="163938942/to_configure_the_custom_setting_for_profileuser.dita" type="task" navtitle="To configure the Custom Setting for Profile/User"/>
+  <topicref href="163938942/to_configure_the_custom_setting_for_default.dita" type="task" navtitle="To configure the Custom Setting for Default"/>
+</map>

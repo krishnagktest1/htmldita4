@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_configure_the_admin_setting_7b88ae">
+  <title>To configure the Admin Setting</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 18, 2021"/>
+      <revised modified="Oct 18, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <b>App Launcher &gt; Admin</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>New.</b></cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>In the <b>Name </b>field, input APTS_DoNotCopyOpportunityToAdobeAgreement.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Set the <b>Value</b> to "true". </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>
+          <image href="../attachments/163938942/163940374.png"><alt></alt></image>
+        </ph>
+      </p>
+      <p>Conga-Adobe Custom Settings contains a <b>Don't Copy Opportunity</b> flag that allows you to prevent the Opportunity field from being copied to the Adobe Agreement object. This can be set as a default for the organization, or for individual Profile and User levels. </p>
+    </result>
+  </taskbody>
+</task>

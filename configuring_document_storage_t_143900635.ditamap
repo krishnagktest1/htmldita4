@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-configuring_document_storage_type">
+  <title>Configuring Document Storage Type</title>
+  <topicref href="configuring_document_storage_t_143900635/configuring_document_storage_type_vsummer21.dita" type="concept" navtitle=".Configuring Document Storage Type vSummer-21"/>
+  <topicref href="configuring_document_storage_t_143900635/to_configure_agreement_document_storage_type.dita" type="task" navtitle="To configure agreement document storage type"/>
+  <topicref href="configuring_document_storage_t_143900635/agreement_document_storage_type_and_enable_file.dita" type="concept" navtitle="Agreement Document Storage Type and Enable File"/>
+</map>

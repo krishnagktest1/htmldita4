@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="managing_adobe_sign_actions_vsummer21_fd48f7">
+  <title>.Managing Adobe Sign Actions vSummer-21</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Jul 26, 2022"/>
+      <revised modified="Jul 26, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Adobe Sign Actions enables the user to verify and update the Agreement settings like the Recipients, Signing Order, Agreement Details like Name, Message, Language, and Signature Type, Reminders, Agreement Deadline, Security Options like Password Protection, and the Attachments to be sent for eSignature. The user can save or delete the agreement as well. </p>
+  </conbody>
+</concept>

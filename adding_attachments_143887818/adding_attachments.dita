@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="adding_attachments_ee3c1f">
+  <title>Adding Attachments</title>
+  <shortdesc>You can add an attachment in one of the following ways.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>In order to send a document for eSignature, you first need to have a document attached to the record. When you send the documents for eSignature, you can add the document to be sent for eSignature manually or auto attach it with an agreement. You can manually attach a document using the Salesforce attachment process, or you can use Document Generation. </p>
+    <p>You can add an attachment in one of the following ways.</p>
+    <ul>
+      <li>Manually attach one or more documents
+You can manually attach the document using the Salesforce attachment process.<ph>
+ </ph></li>
+      <li>Attach a document using Document Generation
+You can use templates to generate a document using Salesforce field values. You can use this feature only if your system admin has configured Add Attachments Enabled.</li>
+    </ul>
+  </conbody>
+</concept>

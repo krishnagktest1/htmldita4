@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="installing_adobe_sign_packages_5097e0">
+  <title>Installing Adobe Sign Packages</title>
+  <shortdesc>You are recommended to download and upgrade packages in a Salesforce sandbox before installing them in your production environment. For information…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Feb 13, 2023"/>
+      <revised modified="Feb 13, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Multiple packages must be installed to implement the complete Adobe Sign solution. Packages for Adobe Sign must be installed in the order indicated in the table in this section. You begin with the conga base packages and then install the integration packages that enable the various products to function together. </p>
+    <p>You are recommended to download and upgrade packages in a Salesforce sandbox before installing them in your production environment. For information on installing and upgrading in a sandbox, please contact Support before you install any packages. </p>
+    <p>
+      <ph>The Conga Push Upgrade is an automated tool that upgrades packages available in your Salesforce org (Production or Sandbox) to the latest versions. In addition, it ensures all the Conga published managed packages are on the latest versions for the registered orgs.<ph> </ph></ph>
+      <ph>To register your org for push upgrade, see </ph>
+      <xref href="../registering_for_conga_upgrade_203495836/registering_for_conga_upgrade_203495836.dita">Registering for Conga Upgrade Program</xref>
+      <ph>.</ph>
+    </p>
+    <p>Install the packages in the following order.</p>
+    <table>
+      <tgroup cols="4">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <colspec colname="col3"/>
+        <colspec colname="col4"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Order</p>
+            </entry>
+            <entry>
+              <p>Package</p>
+            </entry>
+            <entry>
+              <p>Install Center tab to access the package</p>
+            </entry>
+            <entry>
+              <p>Required?</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>1</p>
+            </entry>
+            <entry>
+              <p>Conga Base Library</p>
+            </entry>
+            <entry>
+              <p>Contract Management</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>2</p>
+            </entry>
+            <entry>
+              <p>Conga Contract Lifecycle Management</p>
+            </entry>
+            <entry>
+              <p>Contract Management</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>3</p>
+            </entry>
+            <entry>
+              <p>Conga Quote Management</p>
+            </entry>
+            <entry>
+              <p>CPQ</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>4</p>
+            </entry>
+            <entry>
+              <p>Adobe Sign</p>
+            </entry>
+            <entry>
+              <p>NA</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>5</p>
+            </entry>
+            <entry>
+              <p>Conga CLM EchoSign Integration</p>
+            </entry>
+            <entry>
+              <p>Echosign Integration</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>6</p>
+            </entry>
+            <entry>
+              <p>Conga Quote EchoSign Integration</p>
+            </entry>
+            <entry>
+              <p>Echosign Integration</p>
+            </entry>
+            <entry>
+              <p>Y</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>To install Conga Base Library and Conga Contract Lifecycle Management, see <xref href="https://documentation.conga.com/clm/february-23/installing-conga-clm-203494216.html" scope="external" format="html">Installing Conga CLM</xref>.</p>
+    <p>You must have login credentials to the Community Portal to be able to download packages. </p>
+  </conbody>
+</concept>

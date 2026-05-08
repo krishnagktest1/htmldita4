@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_attach_a_document_manually_6444ff">
+  <title>To attach a document manually</title>
+  <shortdesc>You can also attach the documents manually throughFilesrelated list. The uploaded documents are displayed in bothFilesandNotes &amp; Attachmentsrelated…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>Select the agreement that you want to attach the document.</li>
+      <li>Under the <b>Notes &amp; Attachments</b> related list, click <b>Attach File</b>.</li>
+      <li>Click <b>Choose File</b> and select the agreement that you want to upload.Note<ph/>Ensure that you do not upload a file of size over 12 MB. You can attach a file larger than 12 MB, but it will not be included in the envelope being sent for eSignature.</li>
+      <li>Click <b>Attach File</b>.</li>
+      <li>Click <b>Done</b>.
+
+</li>
+    </ol>
+    <p>You can also attach the documents manually through <b>Files</b> related list. The uploaded documents are displayed in both <b>Files</b> and <b>Notes &amp; Attachments</b> related list. </p>
+  </conbody>
+</concept>

@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_create_an_agreement_template_de190b">
+  <title>To create an agreement template</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Complete this action.<ph>From the App Launcher, find and open the Conga CLM<ph> app. <ph>You can perform the same action in Conga CPQ</ph></ph></ph>
+          <ph>
+            <ph>
+              <ph> app as well. </ph>
+            </ph>
+          </ph>
+        </cmd>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click the<b> <ph>Agreement Templates</ph></b> tab from the navigation bar. </ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b><ph>New</ph></b>.</ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Enter the <b><ph>Template Name </ph></b><ph>and </ph><ph>click</ph><b><ph> Save.</ph></b></ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph><ph>Provide requisite information for the fields pertaining to the <b>Template Details</b> tab. </ph></ph>The Template Details has the core details that relate the agreements created by the template with the referencing Salesforce object. </cmd>
+        <info>
+          <table>
+            <tgroup cols="2">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Field Name</p>
+                  </entry>
+                  <entry>
+                    <p>Description</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Agreement Name</p>
+                  </entry>
+                  <entry>
+                    <p>Enter a name for the agreement or accept the default name. All agreements are initially created with this name.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Salesforce Object</p>
+                  </entry>
+                  <entry>
+                    <p>Select the Salesforce Master Object to be referenced for this agreement template (e.g. Account, Opportunity, Agreement).</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Mapped Data</p>
+                  </entry>
+                  <entry>
+                    <p>ClickMap data into agreement fieldsto define the mapping of fields. Select one of the followingMapping Method:Select from Object- Select this option to map a field of selected Salesforce object to an agreement field.Input Specific Value- Select this option to map a specific field to an agreement field.ClickSave.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Auto Send</p>
+                  </entry>
+                  <entry>
+                    <p>Enable this option if you want to automatically send an agreement after you click theSend for Signaturebutton. The preview of the agreement is not displayed.For Auto Send to work, you must have at least one recipient and attachment defined in the agreement template.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry namest="col1" nameend="col2">
+                    <p>Advanced Options</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Agreement Type</p>
+                  </entry>
+                  <entry>
+                    <p>Select an agreement type.You can filter the templates based on the Agreement Type while sending documents for eSignature. To filter the templates according to the Agreement Type, you must enable theEnable Template Filteringproperty inApttus-Adobe eSignature PropertiesCustom Settings. For more information on how to configure System Properties, refer toSystem Propertiesin theAdobe Sign Services Administrator Guide.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Language</p>
+                  </entry>
+                  <entry>
+                    <p>Select the language of the recipients.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Select the signature type for this agreement</p>
+                  </entry>
+                  <entry>
+                    <p>Select the default value for the signature type to be collected:E-Signature- Electronic signatures will be collected by default.Written Signature- Recipients will be instructed to download the document, physically sign it, scan the signed document, and upload that document to Adobe Sign.</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph><ph>Attach the documents that the recipient should sign in the <b>Attachment</b> tab. If no documents are attached to the template, you need to select the document when configuring the agreement. </ph></ph><ph><ph>Enter the following information, as required. </ph></ph>Field NameDescription<b>Upload to add a document</b><ph><ph>Add a file via drag-and-drop from the desktop or upload a file through a menu driven wizard.</ph></ph><b>Select to add documents</b>You can search for a document by specific libraries using the Search bar under the radio button options:<b>Salesforce CRM &amp; Files</b> - Your personal library. Any documents you upload from your system are stored in this library for future use.<b>Salesforce Documents</b> - The Salesforce library that is shared amongst users.<b>Adobe Sign Library</b> - The library content stored in the Adobe Sign system.<b>Advanced Options</b><b>Add a document from object or runtime variable</b>Select a document or object from a Salesforce object or runtime variable. <ph/>Some salesforce master objects offer additional options for the source of the document (e.g., If the Salesforce Object defined on the Template Details tab is Opportunity, you will have an additional source option of Add from Opportunity Quote).There are three options:<b>Add from Salesforce Object</b><b>Source Type</b> - Choose the object type for the document between File or Attachment.<b>Document Selection</b> - Select the document to attach based on one of these criteria:Latest Document Oldest Document All Documents <b>Document Selection Determined By</b> - Select how the file selection is determined for latest or oldest files.<b>Add from Opportunity Quote</b> - Define the following fields, as required.<b>Quote Type</b> - Select which quote object to use for document selection.<b>Quote Type Determined By</b> - Select how the quote selection is determined for latest or oldest files.<b>Quote Document Type</b> - Select which quote document to add from:Latest Document Oldest Document All Documents<b>Runtime Variable</b> - Dynamically add an attachment from an object.<b>Add a runtime variable name</b> - Specify the variable and ID type from your Salesforce object.<b>Add Form Field Template</b>Import a field template from the Adobe Sign library.</cmd>
+        <info>
+          <p>
+            <ph>
+              <ph>Enter the following information, as required. </ph>
+            </ph>
+          </p>
+        </info>
+        <info/>
+        <info>
+          <table>
+            <tgroup cols="2">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Field Name</p>
+                  </entry>
+                  <entry>
+                    <p>Description</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Upload to add a document</p>
+                  </entry>
+                  <entry>
+                    <p>Add a file via drag-and-drop from the desktop or upload a file through a menu driven wizard.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Select to add documents</p>
+                  </entry>
+                  <entry>
+                    <p>You can search for a document by specific libraries using the Search bar under the radio button options:Salesforce CRM &amp; Files- Your personal library. Any documents you upload from your system are stored in this library for future use.Salesforce Documents- The Salesforce library that is shared amongst users.Adobe Sign Library- The library content stored in the Adobe Sign system.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry namest="col1" nameend="col2">
+                    <p>Advanced Options</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Add a document from object or runtime variable</p>
+                  </entry>
+                  <entry>
+                    <p>Select a document or object from a Salesforce object or runtime variable.Some salesforce master objects offer additional options for the source of the document (e.g., If the Salesforce Object defined on the Template Details tab is Opportunity, you will have an additional source option of Add from Opportunity Quote).There are three options:Add from Salesforce ObjectSource Type- Choose the object type for the document between File or Attachment.Document Selection- Select the document to attach based on one of these criteria:Latest DocumentOldest DocumentAll DocumentsDocument Selection Determined By- Select how the file selection is determined for latest or oldest files.Add from Opportunity Quote- Define the following fields, as required.Quote Type- Select which quote object to use for document selection.Quote Type Determined By- Select how the quote selection is determined for latest or oldest files.Quote Document Type- Select which quote document to add from:Latest DocumentOldest DocumentAll DocumentsRuntime Variable- Dynamically add an attachment from an object.Add a runtime variable name- Specify the variable and ID type from your Salesforce object.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Add Form Field Template</p>
+                  </entry>
+                  <entry>
+                    <p>Import a field template from the Adobe Sign library.</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>
+            <ph>Configure the recipients in the <b>Recipients</b> tab. </ph>
+          </ph>
+        </cmd>
+        <info>
+          <table>
+            <tgroup cols="2">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Field Name</p>
+                  </entry>
+                  <entry>
+                    <p>Description</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Signing Workflow</p>
+                  </entry>
+                  <entry>
+                    <p>Select one of the following option:All Recipients Sign- All of the recipients defined in the template will be required to participate in the process, according to the roles applied to them. This is the setting for all agreements that aren't expected to be signed by the sender only.Only Sender Signs- Enable this option to add the "Only | Sign" functionality to the template.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Recipients</p>
+                  </entry>
+                  <entry>
+                    <p>Recipients can be added by:Salesforce ObjectEmailRuntime Variable</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Message</p>
+                  </entry>
+                  <entry>
+                    <p>Enter the message that you want to deliver to the recipients. The Message section imports theAgreement Namefrom theTemplate Detailstab.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry namest="col1" nameend="col2">
+                    <p>Advanced Options</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Enable Hosted Signature (in-person signature)</p>
+                  </entry>
+                  <entry>
+                    <p>Enable to facilitate hosted, in-person signing if the signer is available.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Enable Preview and Position Fields</p>
+                  </entry>
+                  <entry>
+                    <p>Enable this option to allow you to preview the agreement and to drag-and-drop form fields on to it before sending it out for signature.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Send on Behalf of</p>
+                  </entry>
+                  <entry>
+                    <p>Enter the user on behalf of whom you want to send the agreement if it is sent automatically; else the agreement will be sent on behalf of the current user.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Advanced Verification Methods</p>
+                  </entry>
+                  <entry>
+                    <p>You can configure the verification methods for recipients if you are controlling signer verification based on Internal / External recipient status.</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Configure the merge mapping or data mapping in the <b>Data Mapping</b> tab.</ph><b><ph>Merge Mapping </ph></b><ph>- </ph>Select a data mapping to merge Salesforce fields into an agreement before sending it.<b><ph>Data Mapping </ph></b><ph>- </ph>Select a data mapping to be used to map inputs from a signed agreement back into Salesforce.</cmd>
+        <info>
+          <ul>
+            <li>Merge Mapping - Select a data mapping to merge Salesforce fields into an agreement before sending it.</li>
+            <li>Data Mapping - Select a data mapping to be used to map inputs from a signed agreement back into Salesforce.</li>
+          </ul>
+        </info>
+        <info/>
+      </step>
+      <step>
+        <cmd>Configure any additional <b>Rules</b> to automate common agreement tasks. </cmd>
+        <info>
+          <table>
+            <tgroup cols="2">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Field Name</p>
+                  </entry>
+                  <entry>
+                    <p>Description</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Automatic Reminders</p>
+                  </entry>
+                  <entry>
+                    <p>Select an option for automatic reminders. The options areNever,Every Day,Until Signed; orEvery Week, Until Signed.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Days Until Expiration</p>
+                  </entry>
+                  <entry>
+                    <p>Enter the number of days until the signature request expires.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Post Sign Redirect URL</p>
+                  </entry>
+                  <entry>
+                    <p>Enter a URL to automatically redirect the signers of an agreement to a specified URL after they sign.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Post Sign Redirect Delay</p>
+                  </entry>
+                  <entry>
+                    <p>If theEnable Post Sign Optionssetting is enabled and aPost Sign Redirect URLis specified, enter the number of seconds that should elapse before executing the redirect.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Password protect the signed document</p>
+                  </entry>
+                  <entry>
+                    <p>Enable this option to encrypt the signed PDF that is sent to signers.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Set as default template for all agreements</p>
+                  </entry>
+                  <entry>
+                    <p>Enable this option if you want to set this as the Default agreement template for your new agreements.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Enabled as a Chatter Publisher Actions</p>
+                  </entry>
+                  <entry>
+                    <p>If you have enabledChatter Publisher Actionson your Org, then you can check this box to enable this Agreement Template. The Chatter Publisher Action allows you to send agreements from Chatter.</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b><ph>Save</ph></b>.</ph>
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

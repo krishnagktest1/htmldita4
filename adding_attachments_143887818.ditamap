@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-adding_attachments">
+  <title>Adding Attachments</title>
+  <topicref href="adding_attachments_143887818/adding_attachments.dita" type="concept" navtitle="Adding Attachments"/>
+  <topicref href="adding_attachments_143887818/to_attach_a_document_manually.dita" type="concept" navtitle="To attach a document manually"/>
+</map>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_manage_adobe_sign_actions_5d344c">
+  <title>To manage Adobe Sign actions</title>
+  <shortdesc>Adobe Sign Services enables you to use Adobe Approvals to perform C2A (click-to-accept) on the agreement/proposal. When you approve a quote/proposal…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Jul 26, 2022"/>
+      <revised modified="Jul 26, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>Under the Recipients section, click <b>Add Recipient</b>.</li>
+      <li>Select the <b>Recipient Type</b>. The available options are.OptionDescription<b>Contact</b>Select this option if you want to select an existing contact as a recipient.<b>User</b>Select this option if you want to select an existing user as a recipient.<b>Email</b>Select this option if you want to enter the email address manually.<b>Lead</b>Select this option if you want to enter an existing Lead as a recipient.<b>Group</b>Select this option if you want to enter an existing group as a recipient.</li>
+      <li>
+        <ph>Click the <ph><image href="../attachments/190353539/190353537.png"><alt></alt></image></ph> icon for <b>Recipient</b> to look up the recipient. 
+-or-
+Enter the email address of the recipient in the <b>Email</b> text box, if you have selected Email, Contact, User, or Lead as the Recipient Type. </ph>
+      </li>
+      <li>
+        <ph>Click <b><ph>Add Recipient</ph></b> and perform steps 2 and 3, if there is a requirement to add more recipients. Choose whether the Recipient is an <b>Acceptor </b>or <b>Signer</b>. </ph>
+      </li>
+      <li>
+        <ph>Click <b>Add Me</b> to add yourself as a recipient.</ph>
+      </li>
+      <li><ph>Click <b>Add CC</b>. </ph>Enter the email address of the recipients to send a copy of the document. </li>
+      <li>
+        <ph>If you have entered multiple recipients, you can perform any of the following steps, if required.</ph>
+        <ph>Drag and drop the recipient to change the signing order. </ph>
+        <ph>
+          <ph>Enter the order for recipients<b> </b></ph>
+        </ph>
+        <ph>
+          <ph>to allow the recipients to sign the document in the defined order.</ph>
+        </ph>
+      </li>
+      <li>Select the <b>I need to sign</b>, if you, as a user, want to sign the document as well. If you select this option, you will have the option of selecting whether you want to sign the document first or last. Click<b> First</b> if you want to sign the document before your recipient signs the document. Click <b>Last</b> if you want to sign the document after your recipients sign the document. </li>
+      <li><ph>Select </ph><b>Host signing for the first signer</b> <ph>to allow the sender host in-person signing for the first signer.</ph></li>
+      <li>
+        <ph>Under <b>Identity Verification</b>, select <b>Email</b> or <b>Password</b>. For Password, y<ph>ou must enter the password in <b>Password</b> text box.</ph></ph>
+      </li>
+      <li><ph>Under the <b>Details</b> section, The <b><ph>Agreement Name </ph></b><ph>and</ph><b><ph> Message</ph></b><ph> are displayed</ph><b><ph>. </ph></b></ph>For <b>Opportunity</b>, click the <ph><ph><image href="../attachments/190353539/190353538.png"><alt></alt></image></ph></ph> icon and select an opportunity that you want to associate with this agreement. <ph><ph>For</ph><b><ph> Contract</ph></b><ph>, </ph></ph>click the <ph><ph><image href="../attachments/190353539/190353538.png"><alt></alt></image></ph></ph> icon and select a contract that you want to associate with this agreement. </li>
+      <li><ph>Under the <b>Options</b> section, select the following values:</ph><ph>Select the <b>Password Protect the signed document</b> to force users to enter the password before they open the document that you have sent. You must enter the password in <b>Password</b> text box. </ph><ph>Select the appropriate <b><ph>Completion Deadline </ph></b><ph>for the agreement</ph><ph>.</ph></ph><ph><ph><ph>Select an option from <b>Create Reminder </b>to enable the reminder for the document you want to send. You can select the frequency of reminders as well. The available options are.</ph></ph></ph>OptionDescription<b>Never</b>Select this option if you do not want to send any reminder to your recipient(s).<b>Every Day, Until Signed</b>Select this option if you want to send a reminder to your recipient to sign the document, every day.<b>Every Week, Until Signed</b><ph>Select this option if you want to send a reminder to your recipient to sign the document, every week.</ph>Select the <b>Recipient Language</b>. <ph>Select the <b><ph>Signature Type</ph></b>. The available options are:</ph><b>eSignature</b> <b>Written Signature</b> <ph> </ph></li>
+      <li><ph>If you want to add more documents to the existing attachments, for eSignature, click <b><ph>Add Files </ph></b><ph>and upload the document that you want to send.</ph><b><ph> </ph></b></ph> Note<ph/>Salesforce documents and content files can also be added as agreements. To do so click on <b>Salesforce Content or CRM Files</b> and search for the appropriate document. Click <b>Salesforce Documents</b> if your agreement already exists as any Salesforce documents.</li>
+      <li>
+        <ph>Select the <b>Preview and Add Signature Fields</b>, If you want to preview the document or update the position of signature fields before the document is sent for eSignature. </ph>
+        <ph>Click <b>Next</b>.</ph>
+        <ph>Drag the required fields to the intended area.</ph>
+      </li>
+      <li>
+        <ph>Click <b><ph>Send</ph></b>.</ph>
+      </li>
+    </ol>
+    <p>Adobe Sign Services enables you to use Adobe Approvals to perform C2A (click-to-accept) on the agreement/proposal. When you approve a quote/proposal or agreement using Adobe Approvals, the status of the quote/proposal or agreement is automatically updated to <b>Fully Signed</b>.</p>
+    <p>The Status and Status Category fields will be updated if the Recipients are set as an <b>Acceptor </b>or <b>Signer</b>. </p>
+  </conbody>
+</concept>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="adobe_sign_services_vwinter20_2fd06b">
+  <title>.Adobe Sign Services vWinter-20</title>
+  <shortdesc>Automate and simplify the eSignature process, and send any type of document related to Conga quotes or contracts for eSignature using the Cloud-based…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Jul 30, 2021"/>
+      <revised modified="Jul 30, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Automate and simplify the eSignature process, and send any type of document related to Conga quotes or contracts for eSignature using the Cloud-based Adobe Sign services.</p>
+  </conbody>
+</concept>

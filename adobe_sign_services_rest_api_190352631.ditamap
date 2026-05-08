@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-adobe_sign_services_rest_api">
+  <title>Adobe Sign Services REST API</title>
+  <topicref href="adobe_sign_services_rest_api_190352631/basics.dita" type="concept" navtitle="Basics"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/endpoint.dita" type="concept" navtitle="Endpoint"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/versions.dita" type="concept" navtitle="Versions"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/content_type.dita" type="concept" navtitle="Content Type"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/includes.dita" type="concept" navtitle="Includes"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/caching.dita" type="concept" navtitle="Caching"/>
+  <topicref href="adobe_sign_services_rest_api_190352631/errors.dita" type="concept" navtitle="Errors"/>
+</map>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="about_rest_api_guide_vspring21_d048e3">
+  <title>.About REST API Guide vSpring-21</title>
+  <shortdesc>dobe Sign Services REST API Guide explains the REST APIs provided by Conga Adobe Sign integration.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>dobe Sign Services REST API Guide explains the REST APIs provided by Conga Adobe Sign integration. </p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Topic</p>
+            </entry>
+            <entry>
+              <p>Description</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>What's Covered</p>
+            </entry>
+            <entry>
+              <p>This guide walks the API developers through the complete list of REST APIs provided by Conga Adobe Sign integration.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Primary Audience</p>
+            </entry>
+            <entry>
+              <p>REST API Developer</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>IT Environment</p>
+            </entry>
+            <entry>
+              <p>Refer to the latest Adobe Sign ServicesRelease Notesfor information on System Requirements and Supported Platforms.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Updates</p>
+            </entry>
+            <entry>
+              <p>For a comprehensive list of updates to this guide for each release, refer to theWhat's Newtopic.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Other Resources</p>
+            </entry>
+            <entry>
+              <p>Adobe Sign Services User Guide: Refer to this guide for information on using Adobe Sign Services.Adobe Sign Services Administrator Guide: Refer to this guide for information on setting-up Adobe Sign.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>
+This guide describes the following API:</p>
+    <ul>
+      <li>sendForESignature</li>
+    </ul>
+    <p>Before using Adobe Sign Services, you must be familiar with the following:</p>
+    <ul>
+      <li>Basic Salesforce administration</li>
+      <li>Salesforce and Conga terms and definitions</li>
+    </ul>
+    <p>If you are new to Adobe Sign Services, begin here: <xref href="/pages/createpage.action?spaceKey=ESIGN&amp;title=2021-10-06_15-42-15_About+Adobe+Sign+Services+for+Users&amp;linkCreation=true&amp;fromPageId=143887969">About Adobe Sign Services</xref><xref href="https://documentation.conga.com/display/DSIGNSPR21/Overview" scope="external" format="html">.</xref> </p>
+    <p>
+      <ph>DOC ID: ESIGNSPR21RESTAPI20210302</ph>
+    </p>
+  </conbody>
+</concept>

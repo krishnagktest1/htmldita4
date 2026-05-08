@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="caching_cd09c4">
+  <title>Caching</title>
+  <shortdesc>Server side caching is used and can be configured per request using the cacheStrategy query parameter.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Apr 15, 2021"/>
+      <revised modified="Apr 15, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Server side caching is used and can be configured per request using the cacheStrategy query parameter.</p>
+  </conbody>
+</concept>

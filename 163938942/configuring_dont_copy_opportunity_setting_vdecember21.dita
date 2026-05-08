@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="configuring_dont_copy_opportunity_setting_vdecember21_067e8d">
+  <title>.Configuring Don't Copy Opportunity Setting vDecember-21</title>
+  <shortdesc>Adobe Sign Services will, by default, copy the Opportunity name to the Adobe Sign Agreement document when created. If you do not want the Opportunity…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 18, 2021"/>
+      <revised modified="Oct 18, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Adobe Sign Services will, by default, copy the Opportunity name to the Adobe Sign Agreement document when created. If you do not want the Opportunity to be copied to the Agreement, you can create an Admin Property to prevent this or you can configure the Conga-Adobe Custom Settings. </p>
+  </conbody>
+</concept>

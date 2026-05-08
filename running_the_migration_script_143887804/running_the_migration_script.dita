@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="running_the_migration_script_0a79cf">
+  <title>Running the Migration Script</title>
+  <shortdesc>As an existing customer, if you are upgrading to the current release, you must run a post-install script manually through the developer console.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>As an existing customer, if you are upgrading to the current release, you must run a post-install script manually through the developer console. </ph>
+    </p>
+    <codeblock>List&lt;echosign_dev1__SIGN_Agreement__c&gt; lstAgreements = [SELECT Id,
+ echosign_dev1__Attachment_ID_Order2__c,
+ echosign_dev1__Attachment_ID_Order__c
+ FROM echosign_dev1__SIGN_Agreement__c
+ WHERE echosign_dev1__Status__c != 'Signed'];
+
+if(!lstAgreements.isEmpty()) {
+ for(echosign_dev1__SIGN_Agreement__c agmt : lstAgreements) {
+ agmt.echosign_dev1__Attachment_ID_Order2__c = agmt.echosign_dev1__Attachment_ID_Order__c;
+ }
+ update lstAgreements;
+}
+
+</codeblock>
+  </conbody>
+</concept>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_create_system_properties_record_6e85ee">
+  <title>To create system properties record</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <b>Setup &gt; Build &gt; Develop &gt; Custom Settings</b> and click <b>Manage</b> for Apttus-Adobe eSignature Properties.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>New</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter the <b>Name</b> as System Properties.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select the <b>Force Selections</b> checkbox if you want to force your users to select Attachment(s) and a Template when available while sending a document for eSignature. </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>. </cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>The following managed properties are used throughout this document.</p>
+    </result>
+  </taskbody>
+</task>

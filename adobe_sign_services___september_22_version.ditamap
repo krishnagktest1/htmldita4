@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="id-486ba77e">
+  <title>Adobe Sign Services   September 22 Version</title>
+  <mapref href="193698279.ditamap"/>
+  <mapref href="163938942.ditamap"/>
+  <mapref href="143887975.ditamap"/>
+  <mapref href="231214789.ditamap"/>
+  <mapref href="about_adobe_sign_services_195698385.ditamap"/>
+  <mapref href="about_rest_api_guide_143887969.ditamap"/>
+  <mapref href="adding_attachments_143887818.ditamap"/>
+  <mapref href="adding_the_audit_trail_143887808.ditamap"/>
+  <mapref href="adobe_sign_integration_life_cy_143887816.ditamap"/>
+  <mapref href="adobe_sign_services_features_b_169280990.ditamap"/>
+  <mapref href="adobe_sign_services_for_admini_195696054.ditamap"/>
+  <mapref href="adobe_sign_services_for_rest_a_154938248.ditamap"/>
+  <mapref href="adobe_sign_services_for_users_154938243.ditamap"/>
+  <mapref href="adobe_sign_services_rest_api_190352631.ditamap"/>
+  <mapref href="adobe_sign_services_rest_api_143887979.ditamap"/>
+  <mapref href="adobe_sign_services_157581525.ditamap"/>
+  <mapref href="basic_customization_143887802.ditamap"/>
+  <mapref href="configuring_adobe_sign_admin_s_161156677.ditamap"/>
+  <mapref href="configuring_document_storage_t_143900635.ditamap"/>
+  <mapref href="configuring_mappings_143887809.ditamap"/>
+  <mapref href="creating_agreement_templates_143887894.ditamap"/>
+  <mapref href="customizing_action_button_208510837.ditamap"/>
+  <mapref href="faqs_143887810.ditamap"/>
+  <mapref href="features_by_release_169280994.ditamap"/>
+  <mapref href="getting_started_143887814.ditamap"/>
+  <mapref href="installing_adobe_sign_packages_143887799.ditamap"/>
+  <mapref href="managing_adobe_sign_actions_190353539.ditamap"/>
+  <mapref href="post_installation_configuratio_143887800.ditamap"/>
+  <mapref href="registering_for_conga_upgrade_203495836.ditamap"/>
+  <mapref href="running_the_migration_script_143887804.ditamap"/>
+  <mapref href="selecting_attachments_and_temp_143887937.ditamap"/>
+  <mapref href="sending_for_esignature_143887817.ditamap"/>
+  <mapref href="setting_up_adobe_sign_services_143887798.ditamap"/>
+  <mapref href="system_properties_143887888.ditamap"/>
+  <mapref href="upgrading_adobe_sign_services_195693003.ditamap"/>
+</map>

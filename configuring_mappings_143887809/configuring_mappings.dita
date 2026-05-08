@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="configuring_mappings_917d70">
+  <title>Configuring Mappings</title>
+  <shortdesc>Adobe Sign enables you to map data back and forth between the agreement and the Salesforce org. For detailed information on Mappings, refer to.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Adobe Sign enables you to map data back and forth between the agreement and the Salesforce org. For detailed information on Mappings, refer to.</p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Mapping</p>
+            </entry>
+            <entry>
+              <p>Link</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>Merge Mappings</p>
+            </entry>
+            <entry>
+              <p>https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Data Mappings</p>
+            </entry>
+            <entry>
+              <p>https://helpx.adobe.com/content/dam/help/en/sign/Adobe_Sign_Best_Practices_SFDC.PDF</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

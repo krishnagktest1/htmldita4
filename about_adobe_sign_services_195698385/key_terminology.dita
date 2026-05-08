@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="key_terminology_6134fb">
+  <title>Key Terminology</title>
+  <shortdesc>It is important to understand how terms are used when working with the Adobe Sign Services application.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Oct 25, 2022"/>
+      <revised modified="Oct 25, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>It is important to understand how terms are used when working with the Adobe Sign Services application.</p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Term</p>
+            </entry>
+            <entry>
+              <p>Definition</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>Agreement</p>
+            </entry>
+            <entry>
+              <p>The set of terms and conditions agreed between two or more parties. An agreement consists of structured Salesforce data and stored language dynamically generated into a static document.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Finalize in eSign Server</p>
+            </entry>
+            <entry>
+              <p>A feature that allows you to open the envelope inside the Adobe Sign console.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>
+      <ph>For more information about terms used with Conga products, see<ph> </ph></ph>
+      <xref href="https://documentation.conga.com/display/CPG/Conga+Product+Glossary" scope="external" format="html">Conga Product Glossary</xref>
+      <ph>.</ph>
+    </p>
+  </conbody>
+</concept>

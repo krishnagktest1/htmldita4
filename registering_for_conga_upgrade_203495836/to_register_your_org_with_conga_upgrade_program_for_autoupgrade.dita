@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_register_your_org_with_conga_upgrade_program_for_autoupgrade_7a6d5e">
+  <title>To register your org with Conga Upgrade Program for auto-upgrade</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Jan 03, 2023"/>
+      <revised modified="Jan 03, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>This section provides a high-level flow of the org registration process and early feedback programs. Refer to <i>Conga Upgrade Program documentation</i> for a comprehensive overview of features.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Launch the <xref href="https://pushupgrades.congacloud.com" scope="external" format="html">Conga Upgrade Program's registration page</xref>. </cmd>
+        <info>
+          <xref href="https://pushupgrades.congacloud.com" scope="external" format="html">Conga Upgrade Program's registration page</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>Select your Salesforce org type (<b>Production </b>or <b>Sandbox</b>). The Salesforce login page is displayed.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter your credentials and click <b>Login</b>. You are redirected to the connected app called<ph> </ph><b>Conga Push Upgrade CA</b>, which prompts you to allow access to the org information.</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Allow</b>.<b> </b>The org registration form is displayed.<ph>
+</ph></cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Set Package Access Control </b>to set the accessibility for Conga packages to be upgraded with Conga Upgrade Program.</cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Submit</b>. 
+The <b>Early Feedback</b> pop-up is displayed. <ph>In addition, Conga sends an email notification to the system administrator on successful registration with a list of packages (including dependent packages, if any) handled in the upgrade process. </ph></cmd>
+        <info>
+          <note type="note">
+            <note type="note">
+              <p>The early feedback program executes a test suite to check if the customizations in your org are compatible with the upgrade. For more information, see the <ph><xref href="https://documentation.conga.com/push-upgrade/summer-21/conga-automation-early-feedback-program-152572477.html" scope="external" format="html">Conga Automation Early Feedback program.</xref></ph></p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Try Now</b>. <ph>A </ph><b>Conga Automation Dashboard</b><ph><ph> </ph>is displayed with a<ph> </ph></ph><b>Quick Guide</b><ph><ph> </ph>pop-up. Click<ph> </ph><b>Yes<ph> </ph></b>to go through the quick tour of the dashboard.</ph></cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click<ph> </ph></ph><b>Click to see the test t</b><ph>o view a list of tests to be executed for your org</ph><b><ph>, </ph></b>A <b>List of Tests</b> pop-up is displayed.</cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter your Email ID and Organization Name. You can enter multiple email ids. </cmd>
+      </step>
+      <step>
+        <cmd>Click<ph> </ph><b>Trigger Welcome Email</b>. Conga sends a welcome email to the email ids entered in the previous step with a list of tests performed in the early feedback program.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click<ph> </ph><b>Proceed</b>. A<ph> </ph><b>Conga Services Test Automation Execution Page</b><ph><ph> </ph>is displayed. </ph></cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click the checkbox next to the Job ID and c<ph>lick<ph> </ph></ph><b>Begin Test Execution </b>to <ph>run the predefined automated test suite against your org. </ph></cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>For the latest information on Conga Upgrade Program, see <xref href="https://documentation.conga.com/push-upgrade/2022.4.0/conga-upgrade-program-193698855.html" scope="external" format="html">Conga Upgrade Program documentation</xref>.</ph>
+      </p>
+    </result>
+  </taskbody>
+</task>

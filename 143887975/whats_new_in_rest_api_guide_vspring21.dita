@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="whats_new_in_rest_api_guide_vspring21_dc5bfe">
+  <title>.What's New in REST API Guide vSpring-21</title>
+  <shortdesc>The following table lists changes in the documentation to support each release.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+    <metadata>
+      <category>Release Notes</category>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>The following table lists changes in the documentation to support each release.</p>
+    <table>
+      <tgroup cols="3">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <colspec colname="col3"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Document</p>
+            </entry>
+            <entry>
+              <p>Topic</p>
+            </entry>
+            <entry>
+              <p>Description</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>Spring '21</p>
+            </entry>
+            <entry>
+              <p>All topics</p>
+            </entry>
+            <entry>
+              <p>Complete new REST API guide.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

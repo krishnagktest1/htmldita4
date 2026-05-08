@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-about_adobe_sign_services">
+  <title>About Adobe Sign Services</title>
+  <topicref href="about_adobe_sign_services_195698385/about_adobe_sign_services_vdecember21.dita" type="concept" navtitle=".About Adobe Sign Services vDecember-21"/>
+  <topicref href="about_adobe_sign_services_195698385/key_terminology.dita" type="concept" navtitle="Key Terminology"/>
+</map>

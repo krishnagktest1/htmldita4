@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="errors_39c743">
+  <title>Errors</title>
+  <shortdesc>Any request that returns an error follows a standard format. The Adobe Sign Services API will return an array of errors that contains objects…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 21, 2022"/>
+      <revised modified="Sep 21, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Any request that returns an error follows a standard format. The Adobe Sign Services API will return an array of errors that contains objects containing the status, title, and data with the error details.</p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Code</p>
+            </entry>
+            <entry>
+              <p>Response</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>200</p>
+            </entry>
+            <entry>
+              <p>Success</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>400</p>
+            </entry>
+            <entry>
+              <p>Invalid JSON</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>500</p>
+            </entry>
+            <entry>
+              <p>Something went wrong on our end</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

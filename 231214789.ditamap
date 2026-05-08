@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-conga_customer_community_learning_center_resources">
+  <title>Conga Customer Community &amp; Learning Center Resources</title>
+  <topicref href="231214789/conga_customer_community_learning_center_resources_vseptember22.dita" type="concept" navtitle=".Conga Customer Community &amp; Learning Center Resources vSeptember-22"/>
+  <topicref href="231214789/ready_to_get_started.dita" type="concept" navtitle="Ready to get started?"/>
+</map>

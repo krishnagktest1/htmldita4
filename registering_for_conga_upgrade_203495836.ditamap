@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-registering_for_conga_upgrade_program">
+  <title>Registering for Conga Upgrade Program</title>
+  <topicref href="registering_for_conga_upgrade_203495836/registering_for_conga_upgrade_program_vseptember22.dita" type="concept" navtitle=".Registering for Conga Upgrade Program vSeptember-22"/>
+  <topicref href="registering_for_conga_upgrade_203495836/to_register_your_org_with_conga_upgrade_program_for_autoupgrade.dita" type="task" navtitle="To register your org with Conga Upgrade Program for auto-upgrade"/>
+</map>

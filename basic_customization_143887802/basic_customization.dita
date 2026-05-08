@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="basic_customization_528288">
+  <title>Basic Customization</title>
+  <shortdesc>You can customize your page layouts as per your business requirements. For ease of access, you can add buttons, fields, and related list to your page…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>You can customize your page layouts as per your business requirements. For ease of access, you can add buttons, fields, and related list to your page layouts. Send for Signature button and Notes &amp; Attachments related list are two of the important customizations. </p>
+  </conbody>
+</concept>

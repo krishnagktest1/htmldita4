@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="endpoint_0fbdf2">
+  <title>Endpoint</title>
+  <shortdesc>The Adobe Sign Services API is installed with the Adobe Sign managed package and can be exposed to external applications via a Salesforce site or…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 21, 2022"/>
+      <revised modified="Sep 21, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>The Adobe Sign Services API is installed with the Adobe Sign managed package and can be exposed to external applications via a Salesforce site or community. </p>
+    <table>
+      <tgroup cols="1">
+        <colspec colname="col1"/>
+        <tbody>
+          <row>
+            <entry>
+              <p>https://{testmanaged--clmauto3.my.salesforce.com}/services/apexrest/Apttus_Echosign/echosignIntegration/v1/agreements/:agreementId/sendForESignature</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>You must replace this path <codeph>{testmanaged--clmauto3.my.salesforce.com}</codeph> with your Salesforce org path.</p>
+  </conbody>
+</concept>

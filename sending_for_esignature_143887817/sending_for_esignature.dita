@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="sending_for_esignature_ec47f9">
+  <title>Sending for eSignature</title>
+  <shortdesc>Agreements or Quote/Proposals can be sent for eSignature using Adobe Sign Services. You must have an existing agreement template, a Word file, or an…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>Agreements or Quote/Proposals can be sent for eSignature using Adobe Sign Services. You must have an existing agreement template, a Word file, or an existing document on Salesforce to send your document for eSignature to your recipients. </ph>
+    </p>
+    <ul>
+      <li>
+        <ph>
+          <xref href="../adding_attachments_143887818/adding_attachments_143887818.dita">Adding Attachments</xref>
+        </ph>
+      </li>
+      <li>
+        <ph>
+          <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21" scope="external" format="html">Selecting Attachments and Templates</xref>
+        </ph>
+      </li>
+      <li>
+        <xref href="../managing_adobe_sign_actions_190353539/managing_adobe_sign_actions_190353539.dita">Managing Adobe Sign Actions</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

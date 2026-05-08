@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_install_conga_echosign_integration_packages_ee9319">
+  <title>To install Conga EchoSign Integration packages</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Feb 13, 2023"/>
+      <revised modified="Feb 13, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>For agreement, you must install the <i>Conga Contract Lifecycle Management</i> package 8.325 or higher.</p>
+      <p>For quotes, you must install the <i>Conga Proposal Management</i> package 8.99 or higher.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Go to the <b>Resources &gt; Install Center</b> tab on the Community Portal.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>In <b>My Packages</b> navigation window, under the <b>Echosign Integration</b> section, you will see <b>Conga CLM Adobe Sign Integration</b> and <b>Conga Quote EchoSign Integration</b>. Click the Details link to access the VERSION drop-down, select the version that you want to install.</cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Install Now. </b></cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select the environment in which you want to install the packages.
+Click <b>Install in Production</b> to install the packages in your production org.Click <b>Install in Sandbox</b> to install the packages in your sandbox org.</cmd>
+        <info>
+          <ul>
+            <li>Click Install in Production to install the packages in your production org.</li>
+            <li>Click Install in Sandbox to install the packages in your sandbox org.</li>
+          </ul>
+        </info>
+        <info/>
+      </step>
+      <step>
+        <cmd>In the Salesforce login screen, enter your login credentials and click <b>Log In</b>.</cmd>
+      </step>
+      <step>
+        <cmd>Enter the<b> Password</b> provided.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select the profile for which you want to install the package. You are recommended to select <b>Install for All Users</b>.</cmd>
+      </step>
+      <step>
+        <cmd>If you want to Install for Specific Profiles, you must define the access level for all profiles. Select from one of the following options.</cmd>
+        <choices>
+          <choice>
+            <p>No Access - This is the default setting. Apply this access level to disable all object permissions.</p>
+          </choice>
+          <choice>
+            <p>Full Access - Apply this access level to assign users permissions to Read, Create, Edit, Delete, View All, and Modify All for all objects.</p>
+          </choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Click <b>Set</b>. </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Install</b>. </cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>A message is displayed indicating the installation is underway. Once installed, repeat this procedure for each of the packages.</p>
+    </result>
+  </taskbody>
+</task>

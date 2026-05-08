@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_disable_audit_trail_setting_64450b">
+  <title>To disable audit trail setting</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to<b> Setup &gt; Develop &gt; Custom Settings</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Manage</b> for <b>Adobe Sign Settings</b>.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Deselect <b>Add Audit PDF to Attachment List</b> checkbox.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info/>
+      </step>
+    </steps>
+  </taskbody>
+</task>

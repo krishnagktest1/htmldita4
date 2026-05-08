@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-whats_new_in_rest_api_guide">
+  <title>What's New in REST API Guide</title>
+  <topicref href="143887975/whats_new_in_rest_api_guide_vspring21.dita" type="concept" navtitle=".What's New in REST API Guide vSpring-21"/>
+</map>

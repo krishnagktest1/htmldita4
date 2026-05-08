@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="proposals_and_agreements_5c7ce4">
+  <title>Proposals and Agreements</title>
+  <shortdesc>The Adobe Sign Services works with both Conga CPQ and Conga CLM. The connector works in the same way for both of the products and as a result, this…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>The Adobe Sign Services works with both Conga CPQ and Conga CLM. The connector works in the same way for both of the products and as a result, this guide is generic in order to allow users of both products to use it. </p>
+  </conbody>
+</concept>

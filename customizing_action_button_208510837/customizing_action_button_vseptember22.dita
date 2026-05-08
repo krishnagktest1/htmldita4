@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="customizing_action_button_vseptember22_e82df7">
+  <title>.Customizing Action Button vSeptember-22</title>
+  <shortdesc>To learn how to create custom fields, refer to Salesforce HelpCustom Fields | Salesforce.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2023"/>
+      <revised modified="Mar 09, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>To show the<b> Send For Echosign</b> custom button in the Action Panel in Lightning Mode, you need to configure the SendForEchosign_Custom action button. For using your own customized buttons in the action panel, you need to create custom formula fields with the required logic and add them to the agreement layout. To create a custom formula field for action, follow the naming convention outlined as under:</p>
+    <ol>
+      <li>Go to <b>Setup&gt; Object Manager&gt; Agreement</b> object.</li>
+      <li>Click <b>Fields and Relationships</b> from the left navigation panel.</li>
+      <li>Click <b>New </b>to create a new custom field.</li>
+      <li>Select <b>Formula</b> data type and click <b>Next</b>.</li>
+      <li>For <b>Field Label</b>, enter <i>&lt;action_name&gt;_Custom</i>. For example, to create a Send For Echosign button, enter SendForEchosign_Custom.</li>
+      <li>The value in the field label is automatically copied as <b>Field Name</b> when you click anywhere outside the field.</li>
+      <li>Select the <b>Formula Return Type</b> as Text and click Next.</li>
+      <li>Enter the formula for the action button as per your requirement.
+The following is an example of the formula. If you want to see the Lightning user interface when working in Lightning mode, configure the <b>Apttus_Echosign__LightningSelectAttachment</b> page in the formula.Example<ph/>IF(OR(ISPICKVAL(Apttus__Status_Category__c,"In Authoring"), AND(ISPICKVAL(Apttus__Status_Category__c,"In Signatures"), ISPICKVAL(Apttus__Status__c,"Ready for Signatures")), AND(ISPICKVAL(Apttus__Status_Category__c,"In Signatures"), ISPICKVAL(Apttus__Status__c,"Signature Declined"))), <b>IF(OR($User.UIThemeDisplayed == 'Theme4d', $User.UIThemeDisplayed == 'Theme4t', $User.UIThemeDisplayed == 'Theme4u'), HYPERLINK("/apex/Apttus_Echosign__LightningSelectAttachment?targetPageURL=/apex/Apttus_Echosign__EchoSignInfoEdit&amp;id="&amp;Id, IMAGE("/resource/Apttus_Echosign__eSignature","Send To Other Party For eSignatures"), "_self"), HYPERLINK("/apex/Apttus_Echosign__SelectAttachment?targetPageURL=/apex/Apttus_Echosign__EchoSignInfoEdit&amp;id="&amp;Id, IMAGE("/resource/Apttus_Echosign__eSignature","Send To Other Party For eSignatures"), "_self")</b>), NULL)<ph/>To display an action button in the Action Panel, make sure that the formula entered for the custom formula field returns a non-null value. If the formula returns a Null value, the action button or field would be hidden in the Action Panel.</li>
+      <li>Apply the field's access setting and page layout and click <b>Save</b>. Your action button is created.</li>
+    </ol>
+    <p>
+      <ph>To learn how to create custom fields, refer to Salesforce Help <xref href="https://help.salesforce.com/articleView?id=adding_fields.htm&amp;type=0" scope="external" format="html">Custom Fields | Salesforce</xref>.</ph>
+    </p>
+  </conbody>
+</concept>

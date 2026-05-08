@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="upgrading_to_adobe_sign_services_september_22_e748e0">
+  <title>Upgrading to Adobe Sign Services September '22</title>
+  <shortdesc>This section describes step-by-step instructions to upgrade from December '21 to September '22.</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 20, 2022"/>
+      <revised modified="Sep 20, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>This section describes step-by-step instructions to upgrade from December '21 to September '22. </ph>
+    </p>
+    <p>If you are upgrading the Conga CLM Adobe Sign Integration package to the latest version, you must first upgrade the Conga Contract Lifecycle Management and Adobe Sign packages to the latest version. </p>
+  </conbody>
+</concept>

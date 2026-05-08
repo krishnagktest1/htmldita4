@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_add_ip_ranges_11de7f">
+  <title>To add IP ranges</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 29, 2021"/>
+      <revised modified="Oct 29, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>Go to <b>Salesforce Setup &gt; Security Controls &gt; Network Access. </b></li>
+      <li>Click <b>New.</b> Enter the IP address in the Start and End IP address fields. 
+<i>For the list of suggested IP ranges, see the following Adobe Sign <xref href="https://helpx.adobe.com/sign/system-requirements.html" scope="external" format="html">support article</xref> with their recommendations</i>. </li>
+      <li>Enter the IP range and click <b>Save</b>. </li>
+    </ol>
+  </conbody>
+</concept>

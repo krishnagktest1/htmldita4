@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-configuring_adobe_sign_admin_settings">
+  <title>Configuring Adobe Sign Admin Settings</title>
+  <topicref href="configuring_adobe_sign_admin_s_161156677/configuring_adobe_sign_admin_settings_vdecember21.dita" type="concept" navtitle=".Configuring Adobe Sign Admin Settings vDecember-21"/>
+  <topicref href="configuring_adobe_sign_admin_s_161156677/to_configure_the_adobe_sign_admin_settings.dita" type="task" navtitle="To configure the Adobe Sign Admin Settings"/>
+  <topicref href="configuring_adobe_sign_admin_s_161156677/to_add_ip_ranges.dita" type="concept" navtitle="To add IP ranges"/>
+</map>

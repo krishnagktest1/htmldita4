@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="preparing_for_upgrade_e1ced8">
+  <title>Preparing for Upgrade</title>
+  <shortdesc>You need not back up your configurations. All configurations you performed since you installed your existing release will remain intact after the…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 20, 2022"/>
+      <revised modified="Sep 20, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ul>
+      <li>You go through<i> </i><xref href="https://documentation.conga.com/display/ESIGNSFFBR/Adobe+Sign+Services+Features+by+Release" scope="external" format="html">Adobe Sign Services Features by Release</xref> to know about the new features, enhancements, and deprecated features in Adobe Sign Services since your existing release. After you upgrade Adobe Sign Services to September '22, you cannot roll back to any previous release.</li>
+      <li>You have <xref href="https://documentation.conga.com/display/ESIGNSPR21/Spring+%2721+Release+Notes" scope="external" format="html">supported platforms and system requirements</xref>. </li>
+      <li>You have access to the <b>Install Center</b> on the <xref href="https://community.conga.com/" scope="external" format="html">Community Portal</xref>.</li>
+      <li>You have administrator privileges to your Salesforce org</li>
+    </ul>
+    <p>You need not back up your configurations. All configurations you performed since you installed your existing release will remain intact after the upgrade.</p>
+  </conbody>
+</concept>

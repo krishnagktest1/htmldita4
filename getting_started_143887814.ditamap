@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-getting_started">
+  <title>Getting Started</title>
+  <topicref href="getting_started_143887814/getting_started.dita" type="concept" navtitle="Getting Started"/>
+  <topicref href="getting_started_143887814/logging_into_adobe_sign_services.dita" type="concept" navtitle="Logging into Adobe Sign Services"/>
+  <topicref href="getting_started_143887814/prerequisites.dita" type="concept" navtitle="Prerequisites"/>
+  <topicref href="getting_started_143887814/to_log_in_to_adobe_sign_services.dita" type="concept" navtitle="To log in to Adobe Sign Services"/>
+  <topicref href="getting_started_143887814/proposals_and_agreements.dita" type="concept" navtitle="Proposals and Agreements"/>
+</map>

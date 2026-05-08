@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_install_adobe_sign_packages_8b5ff5">
+  <title>To install Adobe Sign packages</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Feb 13, 2023"/>
+      <revised modified="Feb 13, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <xref href="http://appexchange.salesforce.com" scope="external" format="html">appexchange.salesforce.com</xref>.</cmd>
+        <info>
+          <xref href="http://appexchange.salesforce.com" scope="external" format="html">appexchange.salesforce.com</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>Navigate to Adobe Sign and click <b>Get It Now.</b></cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click the environment where you want to install the package and follow the instructions on the page.</cmd>
+      </step>
+      <step>
+        <cmd>Verify the package installation details and click <b>Continue.</b></cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Review the package API access and click <b>Next.</b></cmd>
+        <info>
+          <note type="note">
+            <note type="note">
+              <p>Ensure you have checked the I have read and agree to the terms and conditions checkbox.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the profile for which you want to install the package. You are recommended to select <b>Install for All Users</b>.</cmd>
+      </step>
+      <step>
+        <cmd>If you want to Install for Specific Profiles, you must define the access level for all profiles. Select from one of the following options.</cmd>
+        <choices>
+          <choice>
+            <p>No Access - This is the default setting. Apply this access level to disable all object permissions.</p>
+          </choice>
+          <choice>
+            <p>Full Access - Apply this access level to assign users permissions to Read, Create, Edit, Delete, View All, and Modify All for all objects.</p>
+          </choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Click <b>Set</b>. </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Install.</b></cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>During installation, if you see an “Approve Third-Party Access” prompt, please select the </ph>
+        <b>Yes, grant access to these third-party web sites</b>
+        <ph> check box and click </ph>
+        <b>Continue</b>
+        <ph>.</ph>
+      </p>
+    </result>
+  </taskbody>
+</task>

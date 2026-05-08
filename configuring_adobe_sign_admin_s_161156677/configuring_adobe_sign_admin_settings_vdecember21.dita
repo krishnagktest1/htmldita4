@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="configuring_adobe_sign_admin_settings_vdecember21_08dd3c">
+  <title>.Configuring Adobe Sign Admin Settings vDecember-21</title>
+  <shortdesc>Before you begin to create agreement templates, it is essential to configure theAdobe Sign Admin Settings.</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 29, 2021"/>
+      <revised modified="Oct 29, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Before you begin to create agreement templates, it is essential to configure the <b>Adobe Sign Admin Settings. </b></p>
+  </conbody>
+</concept>

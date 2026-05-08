@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-sending_for_esignature">
+  <title>Sending for eSignature</title>
+  <topicref href="sending_for_esignature_143887817/sending_for_esignature.dita" type="concept" navtitle="Sending for eSignature"/>
+</map>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-installing_adobe_sign_packages">
+  <title>Installing Adobe Sign Packages</title>
+  <topicref href="installing_adobe_sign_packages_143887799/installing_adobe_sign_packages.dita" type="concept" navtitle="Installing Adobe Sign Packages"/>
+  <topicref href="installing_adobe_sign_packages_143887799/to_install_adobe_sign_packages.dita" type="task" navtitle="To install Adobe Sign packages"/>
+  <topicref href="installing_adobe_sign_packages_143887799/to_install_conga_echosign_integration_packages.dita" type="task" navtitle="To install Conga EchoSign Integration packages"/>
+</map>

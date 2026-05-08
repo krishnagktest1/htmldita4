@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="levels_of_priority_01c9ec">
+  <title>Levels of Priority</title>
+  <shortdesc>"You do not have the level of access necessary to perform the operation you requested. Please contact the owner of the record or your administrator…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 18, 2021"/>
+      <revised modified="Oct 18, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Level</p>
+            </entry>
+            <entry/>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>User</p>
+            </entry>
+            <entry>
+              <p>User location will override both Profile and Default settings.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Profile</p>
+            </entry>
+            <entry>
+              <p>Profile location will override Default settings.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Default</p>
+            </entry>
+            <entry>
+              <p>Sets the standard for the Organization, is overwritten by both Profile and User settings.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>Your users that have Salesforce Platform licenses will require this configuration at least at the Profile level. If this Custom Setting is not configured, the Opportunity field is copied to the Adobe Agreement and prevents Platform License users from sending agreement documents for eSignature and results in the following error:</p>
+    <p>"<ph>You do not have the level of access necessary to perform the operation you requested. Please contact the owner of the record or your administrator if access is necessary. (echosign_dev1__SIGN_Agreement__c)"</ph></p>
+  </conbody>
+</concept>

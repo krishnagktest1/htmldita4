@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="features_by_release_vwinter20_72bfec">
+  <title>.Features by Release vWinter-20</title>
+  <shortdesc>This document contains an overview of features introduced in each major release of Adobe Sign Services. For more information, seeAdobe Sign Services…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Nov 22, 2021"/>
+      <revised modified="Nov 22, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>This document contains an overview of features introduced in each major release of Adobe Sign Services. For more information, see<ph> </ph></ph>
+      <xref href="https://documentation.conga.com/features-by-release/adobe-sign-services-features-by-release-165937435.html" scope="external" format="html">Adobe Sign Services Features by Release.</xref>
+    </p>
+  </conbody>
+</concept>

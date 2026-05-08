@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="creating_agreement_templates_vspring21_9081d1">
+  <title>.Creating Agreement Templates vSpring-21</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p><ph><b>Agreement Templates</b> provide an efficient way of setting up the default values and settings for your agreements. </ph>Agreement Templates include predefining agreement fields like Agreement Name, Message, Signature Type, Language, various Agreement Options, various Agreement Security options, and Mapping Options. You can preset the recipient details, file attachments, expiration date, days until expiration, reminders as well.</p>
+  </conbody>
+</concept>

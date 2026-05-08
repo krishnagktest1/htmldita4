@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="postinstallation_configuration_96adb6">
+  <title>Post-Installation Configuration</title>
+  <shortdesc>After installing the Adobe Sign packages, you must configure the following Adobe Sign Admin Settings.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>After installing the Adobe Sign packages, you must configure the following Adobe Sign Admin Settings.</ph>
+    </p>
+    <ul>
+      <li>
+        <xref href="../configuring_adobe_sign_admin_s_161156677/configuring_adobe_sign_admin_s_161156677.dita">Configuring Adobe Sign Admin Settings</xref>
+      </li>
+      <li>
+        <xref href="../basic_customization_143887802/basic_customization_143887802.dita">Basic Customization</xref>
+      </li>
+      <li>
+        <xref href="../163938942/to_configure_the_admin_setting.dita">Configuring Don't Copy Opportunity Setting</xref>
+      </li>
+      <li>
+        <xref href="../system_properties_143887888/system_properties_143887888.dita">System Properties</xref>
+      </li>
+      <li>
+        <xref href="../configuring_document_storage_t_143900635/configuring_document_storage_t_143900635.dita">Configuring Document Storage Type</xref>
+      </li>
+      <li>
+        <xref href="../customizing_action_button_208510837/customizing_action_button_208510837.dita">Customizing Action Button</xref>
+      </li>
+      <li>
+        <xref href="../running_the_migration_script_143887804/running_the_migration_script_143887804.dita">Running the Migration Script</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

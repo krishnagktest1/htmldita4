@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="upgrading_adobe_sign_services_vseptember22_e4c1f6">
+  <title>.Upgrading Adobe Sign Services vSeptember-22</title>
+  <shortdesc>This section provides information on upgrading Adobe Sign Services to the latest version from the previous two releases.</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 20, 2022"/>
+      <revised modified="Sep 20, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>This section provides information on upgrading Adobe Sign Services to the latest version from the previous two releases.</ph>
+    </p>
+    <p>
+      <ph>If you have not installed Adobe Sign Services, you can contact Support to request an installation link, then perform the standard installation as described in <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages_143887799.dita">Installing Adobe Sign Services</xref>.</ph>
+    </p>
+    <p>
+      <ph>The Conga Push Upgrade is an automated tool that upgrades packages available in your Salesforce org (Production or Sandbox) to the latest versions. In addition, it ensures all the Conga published managed packages are on the latest versions for the registered orgs.<ph> </ph></ph>
+      <ph>To register your org for push upgrade, see </ph>
+      <xref href="https://documentation.conga.com/display/CLM/.Registering+for+Conga+Push+Upgrade+vWinter-20" scope="external" format="html">Registering for Conga Push Upgrade</xref>
+      <ph>.</ph>
+    </p>
+  </conbody>
+</concept>

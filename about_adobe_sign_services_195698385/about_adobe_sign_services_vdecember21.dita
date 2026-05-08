@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="about_adobe_sign_services_vdecember21_e877fd">
+  <title>.About Adobe Sign Services vDecember-21</title>
+  <shortdesc>This guide describes the following tasks:</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Oct 25, 2022"/>
+      <revised modified="Oct 25, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Adobe Sign integration enables customers to electronically sign any type of document associated with quotes or contracts. By integrating Conga with Adobe Sign, customers can streamline the Quote-to-Cash process, improve responsiveness, and eliminate errors. The adapter allows users to obtain electronic signatures for documents associated with quotes or contracts and automatically update the status - all inside Salesforce.</p>
+    <p>When it's time to obtain final approvals for a quote or contract, this Adapter provides a streamlined point-and-click way for users to send attachments for electronic signature. Within the quote or contract, the Send for eSignature feature allows users to dramatically shorten approval cycles by quickly compiling the necessary documents, selecting the right contacts from their Salesforce instance, and easily sending personalized emails. As documents are routed, this Adapter ensures that documents adhere to the appropriate workflows. When legal documents are approved via Adobe Sign, the signature status is automatically updated inside Salesforce, and final signed documents are automatically attached to the quote or contract. With this Adapter, you have a fully secure, auditable, and trackable view of who has approved your documents for quotes or contracts.</p>
+    <p>
+      <ph>This guide describes the following tasks:
+</ph>
+    </p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Administrator Tasks</p>
+            </entry>
+            <entry>
+              <p>User Tasks</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>Installing Adobe Sign ServicesCreating Agreement TemplatesAdding the Audit TrailConfiguring Mappings</p>
+            </entry>
+            <entry>
+              <p>eSignature WorkflowSending Document for eSignature</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>Before using Adobe Sign, you must be familiar with the following:</p>
+    <ul>
+      <li>Basic Salesforce administration</li>
+      <li>Salesforce and Conga terms and definitions</li>
+      <li>Conga CLM administration</li>
+    </ul>
+  </conbody>
+</concept>

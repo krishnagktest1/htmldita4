@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-running_the_migration_script">
+  <title>Running the Migration Script</title>
+  <topicref href="running_the_migration_script_143887804/running_the_migration_script.dita" type="concept" navtitle="Running the Migration Script"/>
+</map>

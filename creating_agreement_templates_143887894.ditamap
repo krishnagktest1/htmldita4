@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-creating_agreement_templates">
+  <title>Creating Agreement Templates</title>
+  <topicref href="creating_agreement_templates_143887894/creating_agreement_templates_vspring21.dita" type="concept" navtitle=".Creating Agreement Templates vSpring-21"/>
+  <topicref href="creating_agreement_templates_143887894/to_create_an_agreement_template.dita" type="task" navtitle="To create an agreement template"/>
+</map>

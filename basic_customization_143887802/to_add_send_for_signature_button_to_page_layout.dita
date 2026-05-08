@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_add_send_for_signature_button_to_page_layout_c3ffbf">
+  <title>To add Send for Signature button to page layout</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>
+        <ph>From the App Launcher, find and open the<ph> Conga CLM<b><ph> </ph></b>app. <ph>You can perform the same action in Conga CPQ app as well. </ph></ph></ph>
+      </li>
+      <li>
+        <ph>Click the <b>Adobe Sign<ph> Admin</ph></b> tab from the navigation bar. </ph>
+      </li>
+      <li>
+        <ph>Click <b>Send for Signature Components</b>.</ph>
+      </li>
+      <li><ph>Click <b><ph>Add to Account</ph></b>. </ph>NotePage Layout customizations can be applied to Contacts, Contracts, Opportunities, and Leads or any custom object as well. Select the appropriate option.</li>
+      <li>
+        <ph>Click <b>Page Layouts</b>.</ph>
+      </li>
+      <li>
+        <ph>Click<b> <ph>Edit</ph></b> next to the Account Layout you want to customize.</ph>
+      </li>
+      <li>
+        <ph>Click <b><ph>Buttons</ph></b> on the layout editor.</ph>
+      </li>
+      <li>
+        <ph>Drag and drop <b><ph>Send for Signature</ph></b> to the <b>Custom Buttons</b> section on the page layout below.</ph>
+        <ph> 
+<ph><image href="../attachments/143887802/143887828.png"><alt></alt></image></ph>
+ </ph>
+      </li>
+      <li>
+        <ph>Click <b><ph>Save</ph></b>.</ph>
+      </li>
+    </ol>
+  </conbody>
+</concept>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="registering_for_conga_upgrade_program_vseptember22_32eb78">
+  <title>.Registering for Conga Upgrade Program vSeptember-22</title>
+  <shortdesc>You can register your org for Conga Upgrade Program to auto-upgrade Conga managed packages. Conga Upgrade Program supports upgrading from the Spring…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Jan 03, 2023"/>
+      <revised modified="Jan 03, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>You can register your org for Conga Upgrade Program to auto-upgrade Conga managed packages. Conga Upgrade Program supports upgrading from the Spring '18 release or later to the latest major release (<i>n</i>) or previous two major releases (<i>n – </i>1 or <i>n </i>– 2). </p>
+  </conbody>
+</concept>

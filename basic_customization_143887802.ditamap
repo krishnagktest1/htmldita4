@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-basic_customization">
+  <title>Basic Customization</title>
+  <topicref href="basic_customization_143887802/basic_customization.dita" type="concept" navtitle="Basic Customization"/>
+  <topicref href="basic_customization_143887802/to_add_send_for_signature_button_to_page_layout.dita" type="concept" navtitle="To add Send for Signature button to page layout"/>
+  <topicref href="basic_customization_143887802/to_add_a_related_list_to_page_layout.dita" type="concept" navtitle="To add a related list to page layout"/>
+</map>

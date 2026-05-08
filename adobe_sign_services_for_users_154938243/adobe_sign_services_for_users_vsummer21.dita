@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="adobe_sign_services_for_users_vsummer21_f78d54">
+  <title>.Adobe Sign Services for Users vSummer-21</title>
+  <shortdesc>With the Adobe Sign Services User Guide, you can find out how Adobe Sign for Adapter works and how to manage your organization's and your customers'…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Dec 08, 2021"/>
+      <revised modified="Dec 08, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>With the Adobe Sign Services User Guide, you can find out how Adobe Sign for Adapter works and how to manage your organization's and your customers' eSignature workflows. </p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Topic</p>
+            </entry>
+            <entry>
+              <p>Description</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>What's Covered</p>
+            </entry>
+            <entry>
+              <p>This guide walks the Adobe Sign user through a set-up of the entire e-Signature process. It covers step-by-step instructions, and use cases for the features provided by the Adobe Sign Services.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Primary Audience</p>
+            </entry>
+            <entry>
+              <p>Individuals who are working on any aspect of contracts: contract managers, contract creators, contract negotiators, and contract reviewers</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>IT Environment</p>
+            </entry>
+            <entry>
+              <p>Refer to the latestRelease Notesfor information on System Requirements and Supported Platforms.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Updates</p>
+            </entry>
+            <entry>
+              <p>For a comprehensive list of updates to this guide for each release, refer toWhat's New in Adobe Sign Services Documentation.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Other Resources</p>
+            </entry>
+            <entry>
+              <p>Conga CLM User Guide: Refer to this guide to set-up the entire contract management process.Adobe Sign Services Administrator Guide: Refer to this guide to set-up the entire Adobe Sign process.X-Author for Contracts User Guide: Refer to this guide for detailed instructions on setting up templates and editing agreement documents.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>Select one of the following topics for more information:</p>
+    <ul>
+      <li>
+        <xref href="../getting_started_143887814/getting_started_143887814.dita">Getting Started</xref>
+      </li>
+      <li>
+        <xref href="../adobe_sign_integration_life_cy_143887816/adobe_sign_integration_life_cy_143887816.dita">Adobe Sign Integration Life cycle</xref>
+      </li>
+      <li>
+        <xref href="../sending_for_esignature_143887817/sending_for_esignature_143887817.dita">Sending for eSignature</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

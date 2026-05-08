@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="agreement_document_storage_type_and_enable_file_9ccadd">
+  <title>Agreement Document Storage Type and Enable File</title>
+  <shortdesc>TheAgreement Document Storage Typecustom setting is dependent on theEnable Filecomply system property. For more information on the Enable File comply…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Apr 02, 2021"/>
+      <revised modified="Apr 02, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>The <b>Agreement Document Storage Type </b>custom setting is dependent on the <b>Enable File </b>comply system property. For more information on the Enable File comply system property, refer to <i>Comply System Properties</i> topic in <i>Conga CLM Administrator Guide</i>.</p>
+    <p>When you send an agreement document for eSignature, you can view documents in the <b>Select Attachments</b> section according to the <b>Enable File</b> comply system property. For more information on selecting attachments when sending documents for eSignature, refer to <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21" scope="external" format="html">Selecting Attachments and Templates</xref> in <i>Adobe Sign Services User Guide</i>.</p>
+    <p>The following table provides the details about how <b>Agreement Document Storage Type </b>custom setting works with the <b>Enable File </b>comply system property when sending documents for eSignature:</p>
+    <table>
+      <tgroup cols="4">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <colspec colname="col3"/>
+        <colspec colname="col4"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Enable File</p>
+            </entry>
+            <entry>
+              <p>When sending documents for eSignature</p>
+            </entry>
+            <entry>
+              <p>Agreement Document Storage Type</p>
+            </entry>
+            <entry>
+              <p>Result</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Documents with File type are displayed while selecting attachments.</p>
+            </entry>
+            <entry>
+              <p>Files</p>
+            </entry>
+            <entry>
+              <p>Documents are successfully sent for eSignature.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Documents with Attachment type are displayed while selecting attachments.</p>
+            </entry>
+            <entry>
+              <p>Files</p>
+            </entry>
+            <entry>
+              <p>Documents are not sent for eSignature and an error message is displayed.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Documents with File type are displayed while selecting attachments.</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>Files are converted into Attachments and attachments are added to the Adobe Agreement.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Documents with Attachment type are displayed while selecting attachments.</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>Documents are successfully sent for eSignature.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>If you want to use the Files document type in Adobe Sign, you must set the Enable File comply system property to true in Conga CLM and convert Attachments to Files. For more information on converting attachments to files, refer to <xref href="https://documentation.conga.com/display/CLM/Converting+Attachments+to+Files" scope="external" format="html">Converting Attachments to Files</xref> in <i>Conga CLM Administrator Guide</i>.</p>
+    <p>After all recipients have completed the signing process, the signed documents are saved in agreement with the File or Attachment type. The storage type is defined by the <b>Enable File </b>comply system property and <b>Agreement Document Storage Type </b>custom setting. The following table provides the details about how documents are saved in agreement:</p>
+    <table>
+      <tgroup cols="4">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <colspec colname="col3"/>
+        <colspec colname="col4"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Enable File</p>
+            </entry>
+            <entry>
+              <p>Agreement Document Storage Type</p>
+            </entry>
+            <entry>
+              <p>Agreement Document Versioning</p>
+            </entry>
+            <entry>
+              <p>Result</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Files</p>
+            </entry>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>A document version is created with the File type and saved under Document Versions Related list.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Files</p>
+            </entry>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Documents with File type are saved under Notes &amp; Attachments and Files related list.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Attachments are converted into Files and a document version with File type is saved under the Document Versions Related list.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Attachments are converted into Files and documents with File type are saved under Notes &amp; Attachments and Files related list.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Files</p>
+            </entry>
+            <entry>
+              <p>NA</p>
+            </entry>
+            <entry>
+              <p>Documents are not sent for eSignature.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>True</p>
+            </entry>
+            <entry>
+              <p>A document version is created with the Attachment type and saved under Document Versions Related list.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Attachments</p>
+            </entry>
+            <entry>
+              <p>False</p>
+            </entry>
+            <entry>
+              <p>Documents with Attachments type are saved under Notes &amp; Attachments related list.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </conbody>
+</concept>

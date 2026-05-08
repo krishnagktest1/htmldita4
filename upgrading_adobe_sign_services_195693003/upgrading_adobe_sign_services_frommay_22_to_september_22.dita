@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="upgrading_adobe_sign_services_frommay_22_to_september_22_b2d161">
+  <title>Upgrading Adobe Sign Services fromMay '22 to September '22</title>
+  <shortdesc>Upgrading Adobe Sign Services fromDecember '21 to September'22</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 20, 2022"/>
+      <revised modified="Sep 20, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>Go to <b>Setup</b> &gt; <b>Installed Packages</b> and ensure that your current Salesforce org has the following May <ph>'22</ph> packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September <ph>'22</ph>. These packages are required to utilize the new features and enhancements of September <ph>'22</ph>.ProductMay '22Upgrade Version (Name | Number)September '22Upgrade Version (Name | Number)Conga Base Library3.1.235 | 3.2353.1.238 | 3.238Conga Contract Lifecycle Management13.1.683 | 13.68313.1.683 | 13.683Conga Quote Management 11.0.0242 | 11.24211.0.0242 | 11.242Adobe Sign24.224.2Conga CLM EchoSign Integration <b> </b>10.1.73 | 10.7310.1.73 | 10.73Conga Quote EchoSign Integration2.0.0014 | 2.142.0.0014 | 2.14</li>
+      <li>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages_143887799.dita">Installing Adobe Sign Services Packages</xref>.</li>
+      <li>After the upgrade is complete, perform the <xref href="../post_installation_configuratio_143887800/post_installation_configuratio_143887800.dita">Post-Install Configuration</xref> tasks.</li>
+    </ol>
+    <p>
+      <ph>Upgrading Adobe Sign Services from </ph>
+      <ph>December '21 to September'22</ph>
+    </p>
+    <ol>
+      <li>Go to <b>Setup</b> &gt; <b>Installed Packages</b> and ensure that your current Salesforce org has the following December <ph>'21</ph> packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September'22. These packages are required to utilize the new features and enhancements of September'22.ProductDecember '21Upgrade Version (Name | Number)September '22Upgrade Version (Name | Number)Conga Base Library2.2.223 | 2.2233.1.238 | 3.238Conga Contract Lifecycle Management12.2.0654 | 12.65413.1.683 | 13.683Conga Quote Management 11.0.0242 | 11.24211.0.0242 | 11.242Adobe Sign23.1424.2Conga CLM EchoSign Integration <b> </b>9.2.69 | 9.6910.1.73 | 10.73Conga Quote EchoSign Integration2.0.0014 | 2.142.0.0014 | 2.14</li>
+      <li>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages_143887799.dita">Installing Adobe Sign Services Packages</xref>.</li>
+      <li>After the upgrade is complete, perform the <xref href="../post_installation_configuratio_143887800/post_installation_configuratio_143887800.dita">Post-Install Configuration</xref> tasks.</li>
+    </ol>
+  </conbody>
+</concept>

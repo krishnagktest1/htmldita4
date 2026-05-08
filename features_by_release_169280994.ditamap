@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-features_by_release">
+  <title>Features by Release</title>
+  <topicref href="features_by_release_169280994/features_by_release_vwinter20.dita" type="concept" navtitle=".Features by Release vWinter-20"/>
+</map>

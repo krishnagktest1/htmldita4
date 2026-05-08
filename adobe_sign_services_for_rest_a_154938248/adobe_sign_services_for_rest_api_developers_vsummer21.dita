@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="adobe_sign_services_for_rest_api_developers_vsummer21_4183e4">
+  <title>.Adobe Sign Services for REST API Developers vSummer-21</title>
+  <shortdesc>Select one of the following topics for more information:</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Jul 28, 2021"/>
+      <revised modified="Jul 28, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Select one of the following topics for more information:</p>
+    <ul>
+      <li>
+        <xref href="../about_rest_api_guide_143887969/about_rest_api_guide_143887969.dita">About REST API Guide</xref>
+      </li>
+      <li>
+        <xref href="../143887975/whats_new_in_rest_api_guide.dita">What's New in REST API Guide</xref>
+      </li>
+      <li>
+        <xref href="../adobe_sign_services_rest_api_190352631/adobe_sign_services_rest_api_190352631.dita">Adobe Sign Services REST API</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_configure_agreement_document_storage_type_4f133d">
+  <title>To configure agreement document storage type</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Apr 02, 2021"/>
+      <revised modified="Apr 02, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <b>Setup &gt; Custom Code &gt; Custom Settings</b> and click <b>Manage</b> for <b>Adobe Sign Settings</b>.</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Edit</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter the value for <b>Agreement Document Storage Type</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info/>
+      </step>
+    </steps>
+  </taskbody>
+</task>

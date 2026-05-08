@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="includes_f3b5a9">
+  <title>Includes</title>
+  <shortdesc>You can easily include resource relationships on most top-level resources. Multiple includes are defined using comma-delimited values.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Apr 15, 2021"/>
+      <revised modified="Apr 15, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>You can easily include resource relationships on most top-level resources. Multiple includes are defined using comma-delimited values.</p>
+  </conbody>
+</concept>

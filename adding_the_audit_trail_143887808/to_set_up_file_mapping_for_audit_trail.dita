@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_set_up_file_mapping_for_audit_trail_ba0451">
+  <title>To set up file mapping for audit trail</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Complete this action.<ph>From the App Launcher, find and open the<ph> Conga CLM app. <ph>You can perform the same action in Conga CPQ app as well. </ph></ph></ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click the<b> Data Mappings</b> tab <ph>from the navigation bar</ph>.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>New</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter the <b>Data Mapping Name</b>. </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select <b>Default Data Mapping</b> check box.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Under the <b>Fields Mapping</b> section, click <b>Add Mapping</b>.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Selected Object</b> link and select <b>Agreement</b> from the picklist menu.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Select</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Under the File Mapping section, click <b>Add Mapping</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>From <b>Which File to Add?</b> picklist menu, select <b>Audit Trail</b>.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>For more information on sending a document for eSignature, refer <i>Sending for eSignature </i>topic in <i>Adobe Sign Services on Salesforce User Guide</i>.</p>
+    </result>
+  </taskbody>
+</task>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-faqs">
+  <title>FAQs</title>
+  <topicref href="faqs_143887810/faqs.dita" type="concept" navtitle="FAQs"/>
+</map>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="basics_53d997">
+  <title>Basics</title>
+  <shortdesc>The Adobe Sign Services API follows a microservice architecture that enables Adobe Sign into any part of an application and is built on theJSON…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 21, 2022"/>
+      <revised modified="Sep 21, 2022"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>The Adobe Sign Services API follows a microservice architecture that enables Adobe Sign into any part of an application and is built on the<ph> </ph><xref href="https://jsonapi.org/" scope="external" format="html">JSON API</xref><ph> </ph>specification, follows predictable<ph> </ph><xref href="https://en.wikipedia.org/wiki/Representational_state_transfer" scope="external" format="html">REST</xref><ph> </ph>URLs, and supports<ph> </ph><xref href="https://en.wikipedia.org/wiki/Cross-origin_resource_sharing" scope="external" format="html">cross-origin resource sharing</xref>.</p>
+  </conbody>
+</concept>

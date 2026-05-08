@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_log_in_to_adobe_sign_services_4d4a56">
+  <title>To log in to Adobe Sign Services</title>
+  <shortdesc>You are successfully logged into Adobe Sign Service.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li><ph>Go to <xref href="http://www.salesforce.com/" scope="external" format="html">http://www.salesforce.com</xref>.</ph>
+<b>Or</b>
+If your organization is using a sandbox or test environment to access Adobe Sign (for example, if you are doing user acceptance testing), go to <xref href="http://test.salesforce.com/" scope="external" format="html">http://test.salesforce.com</xref> instead.</li>
+      <li>
+        <ph>In the toolbar at the top of the page, click <b><ph>Login</ph></b>. The login page opens.</ph>
+        <ph>
+</ph>
+      </li>
+      <li>
+        <ph>Enter your <ph>User Name</ph> and <ph>Password</ph>, and click <b><ph>Log in</ph></b><ph>.</ph>
+</ph>
+      </li>
+    </ol>
+    <p>You are successfully logged into Adobe Sign Service. </p>
+  </conbody>
+</concept>

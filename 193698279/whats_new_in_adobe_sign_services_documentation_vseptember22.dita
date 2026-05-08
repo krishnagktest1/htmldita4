@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="whats_new_in_adobe_sign_services_documentation_vseptember22_b9abdf">
+  <title>.What's New in Adobe Sign Services Documentation vSeptember-22</title>
+  <shortdesc>The following section lists changes in the documentation to support each release.</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Aug 09, 2022"/>
+      <revised modified="Aug 09, 2022"/>
+    </critdates>
+    <metadata>
+      <category>Release Notes</category>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>
+      <ph>The following section lists changes in the documentation to support each release. </ph>
+    </p>
+    <section>
+      <p>
+        <b>September '22</b>
+      </p>
+      <table>
+        <tgroup cols="4">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <colspec colname="col4"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Publication Date</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>September '22</p>
+              </entry>
+              <entry>
+                <p>09 Aug 2022</p>
+              </entry>
+              <entry>
+                <p>Managing Adobe Sign Actions</p>
+              </entry>
+              <entry>
+                <p>Updated existing topic per latest release.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section>
+      <p>
+        <b>December '21</b>
+      </p>
+      <table>
+        <tgroup cols="4">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <colspec colname="col4"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Publication Date</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>December '21</p>
+              </entry>
+              <entry>
+                <p>03 Nov 2021</p>
+              </entry>
+              <entry>
+                <p>Configuring Don't Copy Opportunity Setting</p>
+              </entry>
+              <entry>
+                <p>New Topic.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section>
+      <p>
+        <b>Summer '21</b>
+      </p>
+      <table>
+        <tgroup cols="4">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <colspec colname="col4"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Publication Date</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>Summer '21</p>
+              </entry>
+              <entry>
+                <p>24 Sep 2021</p>
+              </entry>
+              <entry>
+                <p>Configuring Adobe Sign Admin Settings</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated topic to make corrections.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>29 Jun 2021</p>
+              </entry>
+              <entry>
+                <p>Upgrading Adobe Sign Services</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated the topic as per the latest release.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section>
+      <p>
+        <b>Spring '21</b>
+      </p>
+      <table>
+        <tgroup cols="3">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>Spring '21</p>
+              </entry>
+              <entry>
+                <p>Configuring Conga-Adobe Settings</p>
+              </entry>
+              <entry>
+                <p>New topic.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Configuring Document Storage Type</p>
+              </entry>
+              <entry>
+                <p>New topic.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Upgrading Adobe Sign Services</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated Conga CLM EchoSign Integration package name to Conga CLM Adobe Sign Integration for Spring '21.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Selecting Attachments and Templates</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Added note about Enable File comply system property.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>System Properties</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Added Enable Template Filtering property.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Selecting Attachments and Templates</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Interface behavior has changed.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Selecting Attachments and Templates</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated description and screenshot.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section>
+      <p>
+        <b>Winter '20</b>
+      </p>
+      <table>
+        <tgroup cols="3">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>Winter 2020</p>
+              </entry>
+              <entry>
+                <p>Selecting Attachments and Templates</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated screenshots.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Customizing Action Button</p>
+              </entry>
+              <entry>
+                <p>New topic.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>Upgrading Adobe Sign Services</p>
+              </entry>
+              <entry>
+                <p>Modified topic. Updated as per the latest release.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </conbody>
+</concept>

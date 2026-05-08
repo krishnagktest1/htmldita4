@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-managing_adobe_sign_actions">
+  <title>Managing Adobe Sign Actions</title>
+  <topicref href="managing_adobe_sign_actions_190353539/managing_adobe_sign_actions_vsummer21.dita" type="concept" navtitle=".Managing Adobe Sign Actions vSummer-21"/>
+  <topicref href="managing_adobe_sign_actions_190353539/to_manage_adobe_sign_actions.dita" type="concept" navtitle="To manage Adobe Sign actions"/>
+</map>

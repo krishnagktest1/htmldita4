@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-adding_the_audit_trail">
+  <title>Adding the Audit Trail</title>
+  <topicref href="adding_the_audit_trail_143887808/adding_the_audit_trail.dita" type="concept" navtitle="Adding the Audit Trail"/>
+  <topicref href="adding_the_audit_trail_143887808/to_disable_audit_trail_setting.dita" type="task" navtitle="To disable audit trail setting"/>
+  <topicref href="adding_the_audit_trail_143887808/to_set_up_file_mapping_for_audit_trail.dita" type="task" navtitle="To set up file mapping for audit trail"/>
+</map>
